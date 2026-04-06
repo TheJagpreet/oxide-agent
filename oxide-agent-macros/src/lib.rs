@@ -62,7 +62,7 @@ fn extract_doc(attrs: &[syn::Attribute]) -> String {
 /// # Usage
 ///
 /// ```rust,ignore
-/// use oxide_macros::ollama_tool;
+/// use oxide_agent_macros::ollama_tool;
 ///
 /// /// Calculate the compound yield for an ETH staking position.
 /// #[ollama_tool]

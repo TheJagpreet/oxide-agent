@@ -10,7 +10,6 @@
 //!   cargo run --example rag
 
 use std::collections::HashMap;
-use std::path::Path;
 use std::sync::Arc;
 
 use oxide_agent::client::{HttpOllamaClient, OllamaClient};

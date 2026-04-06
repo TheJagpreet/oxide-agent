@@ -203,7 +203,7 @@ oxide-agent/
 │   ├── wasm/       # WasmTool: wasmtime sandbox (feature: wasm-tools)
 │   ├── mojo/       # MojoEmbedder: subprocess bridge (feature: mojo-interop)
 │   └── error.rs    # OxideError unified error type
-├── oxide-macros/   # Procedural macro crate (proc-macro2, quote, syn)
+├── oxide-agent-macros/   # Procedural macro crate (proc-macro2, quote, syn)
 └── examples/       # Runnable examples — see examples/README.md
 ```
 

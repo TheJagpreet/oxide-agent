@@ -1,5 +1,5 @@
 [workspace]
-members = ["oxide-macros"]
+members = ["oxide-agent-macros"]
 
 [package]
 name = "oxide-agent"
