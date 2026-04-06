@@ -1,5 +1,9 @@
 # oxide-agent
 
+<p align="center">
+  <img src="./logo.png" alt="oxide-agent logo" width="500" />
+</p>
+
 A type-safe, high-performance Rust crate for building agentic systems on top of locally-hosted LLMs via [Ollama](https://ollama.com). Designed with the principle that AI agent infrastructure should be as safe and ergonomic as the language it's written in.
 
 > **Why oxide-agent over thin wrappers like `ollama-rs`?**
