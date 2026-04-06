@@ -7,6 +7,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Type-safe, high-performance Rust crate for building agentic systems on Ollama"
 license = "MIT"
+repository = "https://github.com/TheJagpreet/oxide-agent"
 
 [features]
 default = []
